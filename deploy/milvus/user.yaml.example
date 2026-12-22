@@ -1,0 +1,13 @@
+# Copy this file to user.yaml and replace the placeholder key.
+# The real user.yaml is ignored by Git and is mounted into the Milvus container.
+credential:
+  dashscope_apikey:
+    apikey: <your-dashscope-api-key>
+
+function:
+  rerank:
+    model:
+      providers:
+        ali:
+          credential: dashscope_apikey
+          # url: https://dashscope.aliyuncs.com/api/v1/services/rerank/text-rerank/text-rerank
